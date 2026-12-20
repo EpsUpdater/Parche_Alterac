@@ -1,4 +1,4 @@
-{"name":"Alterac","version":"3.1.2","url":null,"files":[
+{"name":"Alterac","version":"3.1.1","url":null,"files":[
 {"file":"6or_barrelsack01.blp","id":986849},
 {"file":"6or_crates01.blp","id":987249},
 {"file":"Arboles/alteracfir01canopyskin01.blp","id":203616},
@@ -369,5 +369,8 @@
 {"file":"shields/vanilla_round_shield/shield_oval_a_01.m2","id":142984},
 {"file":"shields/vanilla_round_shield/shield_oval_a_0100.skin","id":489801},
 {"file":"shields/vanilla_round_shield/shield_round_a_01.m2","id":143001},
-{"file":"shields/vanilla_round_shield/shield_round_a_0100.skin","id":489814}
+{"file":"shields/vanilla_round_shield/shield_round_a_0100.skin","id":489814},
+{"file":"helm_mail_ahnqiraj_a_01_hum00.skin","id":482880},
+{"file":"helm_mail_ahnqiraj_a_01_hum.m2","id":139228},
+{"file":"helm_mail_ahnquiraj_a_01black.blp","id":139239}
 ]}
